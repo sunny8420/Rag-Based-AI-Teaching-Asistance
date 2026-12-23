@@ -1,0 +1,9 @@
+# Python dependencies for the RAG-Based AI Teaching Assistant
+# FFmpeg and Ollama are external system applications; install them separately.
+
+requests
+numpy
+pandas
+scikit-learn
+joblib
+openai-whisper
